@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "station": "Neamatighat",
+  "trained_models": [
+    "LSTM",
+    "Linear Regression",
+    "Persistence",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "selected_by_validation": {
+    "1h": "Persistence",
+    "3h": "XGBoost",
+    "6h": "XGBoost",
+    "12h": "LSTM",
+    "24h": "LSTM"
+  },
+  "metrics_file": "reports/model_results/metrics.csv",
+  "validation_grid_file": "reports/model_results/validation_grid.csv",
+  "test_predictions_file": "reports/model_results/test_predictions.csv",
+  "artifacts": {
+    "1h:Persistence": {
+      "model": "Persistence",
+      "artifact": "models/neamatighat_1h_persistence.pkl"
+    },
+    "3h:XGBoost": {
+      "model": "XGBoost",
+      "artifact": "models/neamatighat_3h_xgboost.pkl"
+    },
+    "6h:XGBoost": {
+      "model": "XGBoost",
+      "artifact": "models/neamatighat_6h_xgboost.pkl"
+    },
+    "12h:LSTM": {
+      "model": "LSTM",
+      "artifact": "models/neamatighat_12h_lstm.keras",
+      "metadata": "models/neamatighat_12h_lstm.pkl"
+    },
+    "24h:LSTM": {
+      "model": "LSTM",
+      "artifact": "models/neamatighat_24h_lstm.keras",
+      "metadata": "models/neamatighat_24h_lstm.pkl"
+    }
+  },
+  "figures": [
+    "reports/figures/model_test_mae_by_horizon.png",
+    "reports/figures/test_actual_vs_predicted_1h.png",
+    "reports/figures/test_residuals_1h.png",
+    "reports/figures/test_actual_vs_predicted_3h.png",
+    "reports/figures/test_residuals_3h.png",
+    "reports/figures/test_actual_vs_predicted_6h.png",
+    "reports/figures/test_residuals_6h.png",
+    "reports/figures/test_actual_vs_predicted_12h.png",
+    "reports/figures/test_residuals_12h.png",
+    "reports/figures/test_actual_vs_predicted_24h.png",
+    "reports/figures/test_residuals_24h.png"
+  ],
+  "split": "chronological by target timestamp: 70% train, next 15% validation, final 15% test",
+  "training_period": {
+    "start": "2021-01-01T00:00:00",
+    "end_exclusive": "2026-01-01T00:00:00"
+  },
+  "tuning": "small declared model grids selected by validation MAE; test set remains unseen until final evaluation",
+  "uncertainty": "not estimated; no interval is reported",
+  "sample_alignment": "Candidates within each horizon share exact forecast-origin and target samples. When the LSTM is evaluated, this set is restricted to origins with complete 24-hour feature windows.",
+  "lstm_evaluation": {
+    "evaluated": true,
+    "sequence_length_hours": 24,
+    "target": "stage change relative to observed origin level; restored to absolute stage for scoring and inference"
+  }
+}

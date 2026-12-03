@@ -1,0 +1,16 @@
+.venv/
+.mplconfig/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+data/processed/*.csv
+!data/processed/model_input.csv
+data/riverguard.sqlite
+
+# Local environments, credentials and report previews
+.env
+.env.*
+*.log
+report_generation/rendered*/
+report_generation/qa_contact_sheets/
+data/raw/*.csv

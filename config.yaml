@@ -1,0 +1,43 @@
+project_name: "RiverGuard AI – Assam Flood Forecasting and Early Warning System"
+study_station: Neamatighat
+station_aliases:
+  - Neamatighat
+  - Nematighat
+forecast_horizons_hours: [1, 3, 6, 12, 24]
+quality_control:
+  level_series_verified: true
+  reason: >-
+    CWC FFS station 019-UBDDIB is identified as Neamatighat at 26.8606 N, 94.2517 E.
+    Its HHS stage observations span 1978-2026, and the 2024-06-20 14:00 value matches
+    the CWC daily bulletin. The CWC API station table provides metre thresholds effective
+    from 2020-08-27. Source timestamps remain naive because the API does not label a zone.
+    No values have been removed; 2021-2025 hourly coverage is 55.95%, with a maximum
+    observed gap of 38 hours. The station gauge zero is not separately documented in the
+    API; stage and threshold values are treated as the same CWC gauge reference.
+  review_notes:
+    - The 2021-2025 modeling window has irregular hourly coverage; no missing hours are filled.
+    - CWC API stage values and CWC operational thresholds share station code 019-UBDDIB.
+    - CWC HFL in current station metadata (87.47 m) differs from the 2024 appraisal (87.37 m).
+    - Assam WRD separately lists Neamatighat danger at 85.04 m; this prototype uses CWC FFS thresholds.
+  required_before_training:
+    - Recheck stage-source integrity when refreshing the official CWC feed.
+    - Keep the final test period chronological and unseen during model selection.
+training_period:
+  start: "2021-01-01"
+  end_exclusive: "2026-01-01"
+thresholds:
+  station: Neamatighat
+  warning_level_m: 84.54
+  danger_level_m: 85.54
+  highest_flood_level_m: 87.47
+  source: "CWC FFS active Neamatighat station 019-UBDDIB; warning/danger effective from 2020-08-27."
+  verified_for_use: true
+  verification_note: >-
+    CWC FFS is used for this CWC gauge's threshold-based research status. Assam WRD lists
+    a conflicting danger level of 85.04 m; the dashboard displays that discrepancy. This
+    prototype does not issue official warnings. CWC's current HFL (87.47 m) differs from
+    the 2024 appraisal value (87.37 m).
+data:
+  timestamp_timezone: "Unspecified by source; preserve source clock as naive local time until NWIC confirms timezone."
+  missing_hours: "Do not interpolate or convert missing telemetry to zero."
+  rainfall_future_inputs: "Do not use observed future rainfall. Only verified observations available at forecast origin may be used."

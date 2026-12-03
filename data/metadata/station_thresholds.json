@@ -1,0 +1,25 @@
+{
+  "source": "CWC FFS active station metadata for Neamatighat (019-UBDDIB), cross-checked against the CWC Appraisal of Floods 2024 and Assam WRD Flood Information System.",
+  "source_urls": [
+    "https://ffs.india-water.gov.in/",
+    "https://ffs.india-water.gov.in/iam/api/flood-forecast-static/",
+    "https://cwc.gov.in/sites/default/files/appraisal-report-2024-publicationcompressed.pdf",
+    "https://waterresources.assam.gov.in/portlets/flood-information-system"
+  ],
+  "units": "m",
+  "stations": {
+    "Dibrugarh": {"warning": 104.70, "danger": 105.70, "hfl": 106.48, "status": "cross-checked"},
+    "Neamatighat": {"warning": 84.54, "danger": 85.54, "hfl": 87.47, "warning_effective_from": "2020-08-27", "danger_effective_from": "2020-08-27", "status": "CWC FFS selected; Assam WRD danger differs", "assam_wrd_danger": 85.04, "appraisal_2024_hfl": 87.37},
+    "Tezpur": {"warning": 64.23, "danger": 65.23, "hfl": 66.59, "status": "cross-checked"},
+    "Guwahati D.C. Court": {"warning": 48.68, "danger": 49.68, "hfl": 51.46, "status": "cross-checked"},
+    "Goalpara": {"warning": 35.27, "danger": 36.27, "hfl": 37.43, "status": "cross-checked"},
+    "Dhubri": {"warning": 27.62, "danger": 28.62, "hfl": 30.37, "status": "minor_hfl_rounding_difference", "assam_wrd_hfl": 30.36}
+  },
+  "risk_rules": {
+    "danger": "predicted/observed level >= station-specific danger level",
+    "warning": "warning level <= level < danger level",
+    "watch": "Only enabled when an explicit, reviewed station-specific watch threshold is configured.",
+    "normal": "level below warning level, provided the exact station threshold is verified.",
+    "unconfigured": "threshold absent, unresolved, or not verified for the exact station."
+  }
+}

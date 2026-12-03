@@ -1,0 +1,105 @@
+[
+  {
+    "resource_id": "assam_river_level_2021_2025",
+    "agency": "Assam Water Resources Department via NWDP/NWIC",
+    "dataset": "River Water Level (Telemetry - Hourly), Assam Department",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/6273c426-32f9-4fdf-b67f-e4e7a46d8554/resource/51640870-5961-4696-b986-b744231f1c9f/download/rwl_tel_hr_assam_999_2021_2025.csv",
+    "local_file": "assam_river_level_2021_2025.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.940373+00:00",
+    "bytes": 10558346,
+    "sha256": "48f9b3e0609dbbf3a312e74c63f52f604671b7587936e6203db4bf770f2bc215"
+  },
+  {
+    "resource_id": "assam_river_level_2026_2030",
+    "agency": "Assam Water Resources Department via NWDP/NWIC",
+    "dataset": "River Water Level (Telemetry - Hourly), Assam Department",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/6273c426-32f9-4fdf-b67f-e4e7a46d8554/resource/847f5630-f231-46c0-922d-0f2f379a5cb8/download/rwl_tel_hr_assam_999_2026_2030.csv",
+    "local_file": "assam_river_level_2026_2030.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.954107+00:00",
+    "bytes": 288072,
+    "sha256": "d873844da487db62438163f0a5000c666590ce5dbe19d446ccec2f9c67a91af5"
+  },
+  {
+    "resource_id": "assam_rainfall_2021_2025",
+    "agency": "Assam Water Resources Department via NWDP/NWIC",
+    "dataset": "Rainfall (Telemetry Hourly), Assam Water Department",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/7c8adfd6-2f7e-4bcc-b23d-f22a815e4b3c/resource/ed78ae27-56c8-4f12-a843-0654ee3a696b/download/rainfall_tel_hr_assam_as_2021_2025.csv",
+    "local_file": "assam_rainfall_2021_2025.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.956180+00:00",
+    "bytes": 9068767,
+    "sha256": "cc3e5c7b975983af07ff95680ffc208bc6eb3138f2a2041891f70de4cd729421"
+  },
+  {
+    "resource_id": "assam_rainfall_2026_2030",
+    "agency": "Assam Water Resources Department via NWDP/NWIC",
+    "dataset": "Rainfall (Telemetry Hourly), Assam Water Department",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/7c8adfd6-2f7e-4bcc-b23d-f22a815e4b3c/resource/e72d7889-0ab9-494f-8e6c-e5a85b71c9fb/download/rainfall_tel_hr_assam_as_2026_2030.csv",
+    "local_file": "assam_rainfall_2026_2030.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.968714+00:00",
+    "bytes": 693501,
+    "sha256": "a00618cdcc4805b29b1a523dc3d3361bba8ed2a4da11ba3ab14fb5b7a4c1aed1"
+  },
+  {
+    "resource_id": "cwc_assam_rainfall_2021_2025",
+    "agency": "Central Water Commission via NWDP/NWIC",
+    "dataset": "Rainfall (Telemetry - Hourly), CWC",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/792f0818-bedf-42ab-a119-dc7002ceb312/resource/1f77001d-77b2-4d2d-a5af-b20168b9d517/download/rainfall_tel_hr_cwc_as_2021_2025.csv",
+    "local_file": "cwc_assam_rainfall_2021_2025.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.970753+00:00",
+    "bytes": 19171861,
+    "sha256": "b0f7831b01ee0f6d167e18457286fd8dac26000ec3121153f4969659e79ad866"
+  },
+  {
+    "resource_id": "cwc_assam_rainfall_2026_2030",
+    "agency": "Central Water Commission via NWDP/NWIC",
+    "dataset": "Rainfall (Telemetry - Hourly), CWC",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/792f0818-bedf-42ab-a119-dc7002ceb312/resource/f9dab5a8-4be1-4fa7-ba46-d08555a6653f/download/rainfall_tel_hr_cwc_as_2026_2030.csv",
+    "local_file": "cwc_assam_rainfall_2026_2030.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.994752+00:00",
+    "bytes": 267593,
+    "sha256": "ce9802553aa5f4d0c91b559e4d1fc7835766c6ef9206e45dfebb8affe7908185"
+  },
+  {
+    "resource_id": "cwc_arunachal_discharge_1970_2025",
+    "agency": "Central Water Commission via NWDP/NWIC",
+    "dataset": "River Discharge (Telemetry - Hourly), CWC",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/aee818d7-2cb6-4790-aa3c-126a72621170/resource/9c755c40-389e-4f5d-92c6-b936d28e51b3/download/river_discharge_tele_hr_cwc_ar_1970_2025.csv",
+    "local_file": "cwc_arunachal_discharge_1970_2025.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:26.995741+00:00",
+    "bytes": 63813371,
+    "sha256": "f0679ea0e6c09ba59a6d012589b90725e70651f942bfcaa6792fb053b703a719"
+  },
+  {
+    "resource_id": "cwc_arunachal_discharge_2026_2030",
+    "agency": "Central Water Commission via NWDP/NWIC",
+    "dataset": "River Discharge (Telemetry - Hourly), CWC",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/aee818d7-2cb6-4790-aa3c-126a72621170/resource/9a7feb81-191e-45df-b808-cd9523a97356/download/river_discharge_tele_hr_cwc_ar_2026_2030.csv",
+    "local_file": "cwc_arunachal_discharge_2026_2030.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:27.064257+00:00",
+    "bytes": 35587860,
+    "sha256": "c8084bc064446b05159a2ca5d91ee05eb232a5640bb80eebd1536409bc59aa32"
+  },
+  {
+    "resource_id": "cwc_minor_rivers_manual_stage_2021_2025",
+    "agency": "Central Water Commission via NWDP/NWIC",
+    "dataset": "River Water Level (Manual - Hourly), CWC: Minor rivers draining into Myanmar and Bangladesh",
+    "source_url": "https://nwdp.nwic.gov.in/dataset/d951a09c-6cf8-470e-be77-e80116f13d34/resource/94690581-fed1-4536-9d95-2fe358c5dcc9/download/rwl_manual_hr_cwc_28_2021_2025.csv",
+    "local_file": "cwc_minor_rivers_manual_2021_2025.csv",
+    "downloaded_at_utc": "2026-11-11T12:55:27.105162+00:00",
+    "bytes": 63170725,
+    "sha256": "8be7d5e715e8a6a480eaa077b44b911ae88fc6faf4d9f9de726af400a0ca53ad"
+  },
+  {
+    "resource_id": "cwc_ffs_neamatighat_hhs",
+    "agency": "Central Water Commission (CWC)",
+    "dataset": "CWC Flood Forecast System: Neamatighat stage history (HHS)",
+    "source_url": "https://ffs.india-water.gov.in/iam/api/new-entry-data/specification/",
+    "portal_url": "https://ffs.india-water.gov.in/",
+    "local_file": "cwc_ffs_neamatighat_hhs.csv",
+    "retrieved_at_utc": "2026-11-12T13:07:41.819291+00:00",
+    "bytes": 4895359,
+    "sha256": "009e03f73f7f2a6afb3519d3428068882d6cf7ef33a3767f27652778775c836a",
+    "records": 114138,
+    "request_filter": "station=019-UBDDIB; datatype=HHS"
+  }
+]

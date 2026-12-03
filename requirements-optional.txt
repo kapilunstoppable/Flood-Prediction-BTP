@@ -1,0 +1,2 @@
+# Optional sequence model dependency; install only if the local OS/Python has a supported wheel.
+tensorflow>=2.16
